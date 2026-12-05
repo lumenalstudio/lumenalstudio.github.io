@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>liminalwall Privacy Policy · Lumenal Studio</title>
+  <meta name="description" content="How the liminalwall desktop wallpaper tool handles Pinterest and other data.">
+  <link rel="canonical" href="https://lumenalstudio.com/liminalwall/privacy/">
+  <meta name="theme-color" content="#0D0F14">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <style>
+    .legal { max-width: 44rem; padding: clamp(3rem, 8vw, 5rem) 0; }
+    .legal h1 { font: 400 clamp(1.6rem, 4vw, 2.2rem)/1.2 "Krona One", sans-serif; margin: 0 0 .75rem; }
+    .legal h2 { margin-top: 2.5rem; }
+    .legal p, .legal li { color: var(--ink-soft); }
+    .legal ul { padding-left: 1.2rem; }
+    .legal li { margin-bottom: .4rem; }
+    .legal strong { color: var(--light); font-weight: 500; }
+    .legal code { font-size: .9em; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/img/icon.svg" alt="" width="30" height="30"><span>LUMENAL STUDIO</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="/">Studio</a>
+        <a href="/isoliminal/">Isoliminal&trade;</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap legal">
+      <p class="eyebrow">Legal</p>
+      <h1>liminalwall Privacy Policy</h1>
+      <p class="small">Effective December 5, 2026</p>
+
+      <p>liminalwall is a Windows desktop tool by Lumenal Studio LLC that sets liminal-space images as desktop wallpaper. It runs entirely on the user's own computer. It has no server, no accounts of its own and no analytics. This policy explains what it does with data, including data from Pinterest. For our website, games and community spaces, see the <a href="/privacy/">Lumenal Studio privacy policy</a>.</p>
+
+      <h2>Pinterest data it reads</h2>
+      <p>When you choose "Connect Pinterest" and grant access, liminalwall uses the Pinterest API to read:</p>
+      <ul>
+        <li><strong>Your boards:</strong> the list of boards on the Pinterest account that granted access, including secret boards.</li>
+        <li><strong>The pins on those boards:</strong> image links, titles, descriptions and alt text.</li>
+      </ul>
+      <p>It asks only for read access (<code>boards:read</code>, <code>boards:read_secret</code>, <code>pins:read</code>, <code>pins:read_secret</code>). It never creates, edits or deletes boards or pins, and it does not read other users' data.</p>
+
+      <h2>How the data is used</h2>
+      <ul>
+        <li>Pin images from the boards you switch on are downloaded to your computer and shown as your desktop wallpaper.</li>
+        <li>Pin titles, descriptions and alt text are used only on your computer, to sort images into themes and to filter out images with people or AI-generated content.</li>
+        <li>Nothing is sold, shared, or sent to Lumenal Studio or any third party.</li>
+      </ul>
+
+      <h2>What is stored, and where</h2>
+      <ul>
+        <li>Everything is stored only on your computer, in <code>%LOCALAPPDATA%\liminalwall</code>.</li>
+        <li>Pinterest access and refresh tokens are encrypted with Windows Data Protection (DPAPI), so only your Windows user account can read them.</li>
+        <li>Downloaded images and basic information about each one (source, link, theme) are kept in a local library.</li>
+        <li>Screenshots and notes from the app's built-in feedback feature stay on your computer.</li>
+      </ul>
+
+      <h2>Other services it contacts</h2>
+      <p>To find public images, liminalwall also downloads public posts and images from Lemmy, Bluesky and Wallhaven. It does not send them any of your Pinterest data or personal information.</p>
+
+      <h2>Removing access and data</h2>
+      <ul>
+        <li>To revoke Pinterest access, remove liminalwall under Pinterest Settings &rarr; Security and logins &rarr; Apps.</li>
+        <li>To delete all local data, quit liminalwall and delete the <code>%LOCALAPPDATA%\liminalwall</code> folder.</li>
+      </ul>
+
+      <h2>Children</h2>
+      <p>liminalwall is not directed to children under 13 and does not knowingly collect their personal information.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>We will update this page when liminalwall's data handling changes, and change the effective date above.</p>
+
+      <h2>Contact</h2>
+      <p>Lumenal Studio LLC<br>Washington State, USA<br><a href="mailto:admin@lumenalstudio.com?subject=liminalwall%20privacy">admin@lumenalstudio.com</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; 2026 Lumenal Studio LLC. All rights reserved.</span>
+      <span><a href="/">Lumenal Studio</a> · <a href="/privacy/">Privacy</a> · <a href="mailto:admin@lumenalstudio.com">Contact</a></span>
+    </div>
+  </footer>
+</body>
+</html>
